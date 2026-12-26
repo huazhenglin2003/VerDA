@@ -2,6 +2,8 @@
 
 This repository contains the official implementation of our paper **"Attention Heads are Complementary Visual Units: Mitigating Hallucinations in LVLMs via Adaptive Visual Cues Focusing"**, accepted at **NeurIPS 2026**.
 
+📄 Paper: https://openreview.net/pdf?id=q8PFA0lviK
+
 ---
 
 ## 🛠️ Installation
@@ -93,3 +95,20 @@ If these variables are omitted, the defaults are `./data`, `./models`, and
 ## 📚 Citations
 
 If you find this work useful, please cite us. 😉
+
+```bibtex
+@inproceedings{hua2026attention,
+    title = "Attention Heads are Complementary Visual Units: Mitigating Hallucinations in {LVLM}s via Adaptive Visual Cues Focusing",
+    author = "Hua, Zhenglin and
+        Xie, Yutong and
+        Hou, Yaxin and
+        Tang, Jiawei and
+        He, Jinghan and
+        Guo, Haiyun and
+        Fang, Junfeng and
+        Jia, Yuheng",
+    booktitle = "The Fortieth Annual Conference on Neural Information Processing Systems",
+    year = "2026",
+    url = "https://openreview.net/forum?id=q8PFA0lviK"
+}
+```
