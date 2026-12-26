@@ -34,7 +34,7 @@ def use_verda(
 
     threshold = rho * total_head_attn                                       # [bsz, heads, 1]
 
-    k_min = max(1, math.ceil(0.1 * n_img))
+    k_min = max(1, math.ceil(min_keep * n_img))
 
     cover_mask = cumsum_attn >= threshold                                   # [bsz, heads, n_img]
     first_true_idx = cover_mask.float().argmax(dim=-1)                      # [bsz, heads]
